@@ -1,30 +1,45 @@
-# Hi there, I'm Kahlz 🌸
-
-`> coding for fun ~ Developer (=_=) • Self-taught ~ I Use Arch, BTW`
+<div align="center">
+  <img src="img/hi.gif" width="200" alt="Hi GIF">
+  <h1>Hi there, I'm Kahlz 🌸</h1>
+  <p><em>`> coding for fun ~ Developer (=_=) • Self-taught ~ I Use Arch, BTW`</em></p>
+</div>
 
 ---
 
 ## 🌟 Who am I
 
-I'm a developer who loves building things. When I'm not coding, I'm probably playing game or exploring new tech. My repos are mostly HTML/JS/Python wrappers, tools, and small apps.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Kahlz&style=flat-square&color=ff69b4" alt="Profile Views" />
+</p>
+
+I'm a self-taught developer who loves building lightweight tools, wrappers, and web applications. When I'm not writing code or tweaking my Arch Linux setup, you'll find me exploring anime, games, and new tech.
 
 ---
 
 ## 🛠️ Languages & Tools
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white" />
+</p>
 
 ---
 
-## 📊 Stats & Metrics
+## 📊 GitHub Stats
 
-- **Repositories**: 10 public repos
-- **Languages**: Python, JS, HTML/CSS
-- **Specialty**: Lightweight web apps, utilities, and Android APK wrappers
+<div align="center">
+  <p>
+    <img src="https://github-readme-stats.vercel.app/api?username=Kahlz&show_icons=true&theme=radical&hide_border=true&bg_color=1a1b26" alt="Kahlz's GitHub Stats" />
+  </p>
+  <p>
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kahlz&layout=compact&theme=radical&hide_border=true&bg_color=1a1b26" alt="Top Languages" />
+  </p>
+</div>
 
 ---
 
@@ -36,7 +51,8 @@ I'm a developer who loves building things. When I'm not coding, I'm probably pla
 
 ---
 
-## 🔗 Connect
+## 🎮 Vibe & Connect
 
+- **OS**: Arch Linux 🐧
 - **GitHub**: [github.com/Kahlz](https://github.com/Kahlz)
-- **Vibe**: Dark mode, clean UI, minimal friction.
+- **Status**: Coding, gaming, and sipping coffee ☕ (~_~)
