@@ -1,7 +1,5 @@
 <div align="center">
-  <img src="img/hi.gif" width="250" alt="Hi GIF">
-  <h1>Hi there, I'm Kahlz 🌸</h1>
-  <p><em>`> coding for fun ~ Developer (=_=) • Self-taught ~ I Use Arch, BTW`</em></p>
+  <img src="img/banner.gif" alt="banner GIF">
 </div>
 
 <br />
