@@ -37,7 +37,7 @@ I'm a self-taught developer who loves building lightweight tools, wrappers, and 
 <div align="center">
   <table>
     <tr>
-      <td><img src="https://github-readme-stats.vercel.app/api?username=Kahlz&show_icons=true&theme=radical&hide_border=true&bg_color=1a1b26" alt="Kahlz's GitHub Stats" width="400"/></td>
+      <td><img src="https://github-readme-stats.vercel.app/api?username=Kahlz&show_icons=true&theme=radical&hide_border=true&bg_color=1a1b26" alt="Kahlz's GitHub Stats" /></td>
       <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kahlz&layout=compact&theme=radical&hide_border=true&bg_color=1a1b26" alt="Top Languages" width="400"/></td>
     </tr>
   </table>
