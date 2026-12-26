@@ -1,16 +1,18 @@
 <div align="center">
-  <img src="img/hi.gif" width="200" alt="Hi GIF">
+  <img src="img/hi.gif" width="250" alt="Hi GIF">
   <h1>Hi there, I'm Kahlz 🌸</h1>
   <p><em>`> coding for fun ~ Developer (=_=) • Self-taught ~ I Use Arch, BTW`</em></p>
 </div>
 
+<br />
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=Kahlz&style=flat-square&color=ff69b4" alt="Profile Views" />
+</div>
+
 ---
 
-## 🌟 Who am I
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Kahlz&style=flat-square&color=ff69b4" alt="Profile Views" />
-</p>
+## 👋 Who am I
 
 I'm a self-taught developer who loves building lightweight tools, wrappers, and web applications. When I'm not writing code or tweaking my Arch Linux setup, you'll find me exploring anime, games, and new tech.
 
@@ -33,12 +35,12 @@ I'm a self-taught developer who loves building lightweight tools, wrappers, and 
 ## 📊 GitHub Stats
 
 <div align="center">
-  <p>
-    <img src="https://github-readme-stats.vercel.app/api?username=Kahlz&show_icons=true&theme=radical&hide_border=true&bg_color=1a1b26" alt="Kahlz's GitHub Stats" />
-  </p>
-  <p>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kahlz&layout=compact&theme=radical&hide_border=true&bg_color=1a1b26" alt="Top Languages" />
-  </p>
+  <table>
+    <tr>
+      <td><img src="https://github-readme-stats.vercel.app/api?username=Kahlz&show_icons=true&theme=radical&hide_border=true&bg_color=1a1b26" alt="Kahlz's GitHub Stats" width="400"/></td>
+      <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kahlz&layout=compact&theme=radical&hide_border=true&bg_color=1a1b26" alt="Top Languages" width="400"/></td>
+    </tr>
+  </table>
 </div>
 
 ---
@@ -51,7 +53,7 @@ I'm a self-taught developer who loves building lightweight tools, wrappers, and 
 
 ---
 
-## 🎮 Vibe & Connect
+## 📬 Connect With Me
 
 - **OS**: Arch Linux 🐧
 - **GitHub**: [github.com/Kahlz](https://github.com/Kahlz)
